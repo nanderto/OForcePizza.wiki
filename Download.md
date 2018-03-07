@@ -1,1 +1,1 @@
-Latest Download [Download](https://github.com/nanderto/OForcePizza/blob/master/Pizza.exe)
+Latest [Download](https://github.com/nanderto/OForcePizza/blob/master/Pizza.exe)
